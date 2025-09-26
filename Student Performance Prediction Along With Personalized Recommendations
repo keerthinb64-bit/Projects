@@ -1,0 +1,9 @@
+Our project is a personalized learning recommendation system that predicts for each student whether they should be given videos, documents/PDFs, or advanced materials, based on their background, study habits, past performance, and resource usage. We collect student data, train a classification model on that data, integrate the model into a web portal where students input their features, and then the system shows them the recommended content type along with resource links. We also log user actions to improve the recommendations over time.
+Collect features like: demographics, study time, past grades, videos watched, documents opened
+Define target recommendation classes: video / document / advanced
+Generate or obtain dataset (synthetic or real) and train a classification model
+Save trained model (e.g. .pkl) and load it into your web backend
+Build frontend: forms for input, and pages to display recommendations
+Create logging to track which recommendations students actually click / consume
+Use feedback data to retrain or refine the model
+Deploy the system so real students can use it
